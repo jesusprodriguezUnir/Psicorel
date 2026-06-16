@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jesusprodriguezunir.github.io/Psicorel/sitemap.xml

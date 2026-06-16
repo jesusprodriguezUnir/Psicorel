@@ -1,0 +1,15 @@
+{
+  "name": "psicorel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio web estático de Psicorel — Leticia Cabeza, psicóloga en Chamberí (Madrid). Bilingüe ES/FR.",
+  "scripts": {
+    "dev": "serve . -l 3000",
+    "start": "serve . -l 3000",
+    "serve": "serve ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  },
+  "license": "UNLICENSED"
+}

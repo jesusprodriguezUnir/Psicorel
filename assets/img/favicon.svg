@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Psicorel">
+  <rect width="64" height="64" rx="14" fill="#1a6e6c"/>
+  <!-- cisne -->
+  <ellipse cx="36" cy="43" rx="16" ry="9" fill="#fdfdfb"/>
+  <path d="M28 21 C 23 26, 28 33, 34 36" stroke="#fdfdfb" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <circle cx="28" cy="18" r="4.6" fill="#fdfdfb"/>
+  <path d="M24 16.5 l -6 1.5 l 6 1.5 z" fill="#d99a3a"/>
+  <circle cx="29.5" cy="17" r="1" fill="#1a6e6c"/>
+  <path d="M30 41 Q 38 34 50 40" stroke="#1a6e6c" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>

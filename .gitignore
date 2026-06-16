@@ -1,0 +1,27 @@
+# Dependencias
+node_modules/
+
+# Sidecar de estado de los <image-slot> (solo runtime de edición)
+.image-slots.state.json
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporales
+*.tmp
+.cache/
+dist/

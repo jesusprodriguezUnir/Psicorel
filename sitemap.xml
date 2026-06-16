@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://jesusprodriguezunir.github.io/Psicorel/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jesusprodriguezunir.github.io/Psicorel/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jesusprodriguezunir.github.io/Psicorel/index-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jesusprodriguezunir.github.io/Psicorel/"/>
+  </url>
+  <url>
+    <loc>https://jesusprodriguezunir.github.io/Psicorel/index-fr.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jesusprodriguezunir.github.io/Psicorel/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jesusprodriguezunir.github.io/Psicorel/index-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jesusprodriguezunir.github.io/Psicorel/"/>
+  </url>
+  <url><loc>https://jesusprodriguezunir.github.io/Psicorel/terapia-individual.html</loc></url>
+  <url><loc>https://jesusprodriguezunir.github.io/Psicorel/espacio-grupal.html</loc></url>
+  <url><loc>https://jesusprodriguezunir.github.io/Psicorel/para-profesionales.html</loc></url>
+  <url><loc>https://jesusprodriguezunir.github.io/Psicorel/trayectoria.html</loc></url>
+  <url><loc>https://jesusprodriguezunir.github.io/Psicorel/actividades.html</loc></url>
+  <url><loc>https://jesusprodriguezunir.github.io/Psicorel/colaboraciones.html</loc></url>
+  <url><loc>https://jesusprodriguezunir.github.io/Psicorel/contacto.html</loc></url>
+</urlset>
