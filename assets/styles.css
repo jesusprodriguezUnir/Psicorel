@@ -43,6 +43,12 @@ img { max-width: 100%; display: block; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
+:focus-visible {
+  outline: 2px solid var(--deep);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
 .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 32px; }
 
 .skip {
@@ -63,6 +69,8 @@ h1, h2, h3, .display {
 h1 { font-size: clamp(36px, 4.8vw, 56px); }
 h2 { font-size: clamp(27px, 3.1vw, 38px); }
 h3 { font-size: clamp(20px, 2vw, 25px); }
+/* h2 de sección secundaria: mantiene el tamaño visual de un h3 sin romper la jerarquía */
+h2.h2-sm { font-size: clamp(20px, 2vw, 25px); }
 h1 em, h2 em { font-style: normal; font-weight: 700; color: var(--deep); }
 
 p { margin: 0 0 1em 0; text-wrap: pretty; }
@@ -198,7 +206,7 @@ strong { font-weight: 600; }
   overflow: hidden;
   background: var(--paper-2);
 }
-.arch image-slot { width: 100%; height: 100%; }
+.arch img { width: 100%; height: 100%; object-fit: cover; }
 .hero-media .arch { aspect-ratio: 4 / 5; }
 .hero-media figcaption {
   margin-top: 12px; font-size: 13px; color: var(--ink-soft);
@@ -274,7 +282,7 @@ strong { font-weight: 600; }
 a.card { color: var(--ink); }
 a.card:hover { text-decoration: none; transform: translateY(-3px); box-shadow: 0 14px 32px oklch(0.145 0.01 260 / 10%); }
 .card-media { aspect-ratio: 16 / 10; background: var(--paper-2); }
-.card-media image-slot { width: 100%; height: 100%; }
+.card-media img { width: 100%; height: 100%; object-fit: cover; }
 .card-body { padding: 26px 28px 28px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
 .card-body h3 { margin: 0; }
 .card-body p { margin: 0; font-size: 15px; color: var(--ink-soft); }
@@ -359,7 +367,7 @@ a.card:hover { text-decoration: none; transform: translateY(-3px); box-shadow: 0
 .foot-brand p { margin: 10px 0 0; line-height: 1.6; }
 .foot-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 9px; }
 .foot-seal { margin-top: 22px; }
-.foot-seal image-slot { width: 250px; height: 60px; }
+.foot-seal img { width: 250px; height: 60px; object-fit: contain; border-radius: 8px; }
 .foot-bottom {
   border-top: 1px solid oklch(0.95 0.01 183 / 0.14);
   padding: 22px 0 28px;
@@ -390,6 +398,10 @@ a.card:hover { text-decoration: none; transform: translateY(-3px); box-shadow: 0
 .article-aside figcaption {
   margin-top: 10px; font-size: 13px; color: var(--ink-soft);
   text-align: center;
+}
+.aside-seal {
+  width: 180px; height: 90px; object-fit: contain;
+  align-self: center; border-radius: 8px;
 }
 
 /* ---------- Credentials list ---------- */
